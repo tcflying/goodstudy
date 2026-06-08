@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "seed": "ai-world-001",
+  "createdAt": "2026-06-08T10:57:59.369Z",
+  "regions": {
+    "hobbiton": {
+      "file": "world/regions/hobbiton.json",
+      "name": "Hobbiton",
+      "location": "shire",
+      "baseRealm": "shire",
+      "worldPos": [
+        0,
+        0
+      ],
+      "exits": {
+        "east": "bywater"
+      },
+      "locked": true,
+      "contentHash": "5b0f651caaa2c1b1",
+      "provenance": {
+        "storyBeat": "A peaceful hobbit village with a mill by the river, the Green Dragon inn, gardens and a road leading east",
+        "generator": "deterministic-keyword-v1",
+        "createdAt": "2026-06-08T10:58:55.847Z"
+      }
+    },
+    "bywater": {
+      "file": "world/regions/bywater.json",
+      "name": "Bywater",
+      "location": "shire",
+      "baseRealm": "shire",
+      "worldPos": [
+        1,
+        0
+      ],
+      "exits": {
+        "west": "hobbiton",
+        "east": "bree"
+      },
+      "locked": true,
+      "contentHash": "6f70f906de1be09c",
+      "provenance": {
+        "storyBeat": "A market hamlet downstream with a stone bridge and a crossroads, the road continuing east toward Bree",
+        "generator": "deterministic-keyword-v1",
+        "createdAt": "2026-06-08T10:58:55.916Z"
+      }
+    },
+    "bree": {
+      "file": "world/regions/bree.json",
+      "name": "Bree",
+      "location": "mixed",
+      "baseRealm": "shire",
+      "worldPos": [
+        2,
+        0
+      ],
+      "exits": {
+        "west": "bywater"
+      },
+      "locked": true,
+      "contentHash": "f5d451c56db3ad56",
+      "provenance": {
+        "storyBeat": "A rainy crossroads town of men with an inn called the Prancing Pony, a market and a signpost, the road running east-west",
+        "generator": "deterministic-keyword-v1",
+        "createdAt": "2026-06-08T10:59:35.875Z"
+      }
+    }
+  }
+}
