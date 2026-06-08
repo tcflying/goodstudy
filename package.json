@@ -8,7 +8,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "validate:collections": "node scripts/validate-collections.mjs"
+    "validate:collections": "node scripts/validate-collections.mjs",
+    "generate:region": "node scripts/generate-region.mjs",
+    "validate:world": "node scripts/validate-world.mjs"
   },
   "dependencies": {
     "@hugeicons/core-free-icons": "^3.1.1",
